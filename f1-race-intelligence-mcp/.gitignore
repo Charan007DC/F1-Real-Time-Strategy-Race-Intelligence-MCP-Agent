@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local runtime data
+data/chroma/
+data/fastf1_cache/
+
+# Regulations PDFs (add your own)
+data/regulations/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
